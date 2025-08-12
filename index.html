@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>GitOps Demo</title></head>
+<body>
+  <h1>GitOps Demo (Flask Only)</h1>
+  <form method="post">
+    <input name="name" placeholder="Add item..." required>
+    <button type="submit">Add</button>
+  </form>
+  <h3>Items</h3>
+  <ul>
+    {% for name in items %}
+      <li>{{name}}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
